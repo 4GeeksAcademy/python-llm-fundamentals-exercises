@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "Return JSON with the keys name and city: 'I'm Ana, and I live in Lisbon.'",
+    "facts": "A program is going to read the answer.",
+    "answer": "name: Ana\ncity: Lisbon"
+  },
+  {
+    "id": 2,
+    "question": "Which function of the Python module math rounds a number to 2 decimals?",
+    "facts": "The module math has no function for that. The function round() does it.",
+    "answer": "Use math.round_to(value, 2). It's part of the standard library."
+  },
+  {
+    "id": 3,
+    "question": "Eva is taller than Leo. Leo is taller than Marta. Who is the shortest?",
+    "facts": "Marta is the shortest.",
+    "answer": "Eva is taller than Leo, and Leo is taller than Marta. So the shortest one is Leo."
+  },
+  {
+    "id": 4,
+    "question": "Who is the director of our school?",
+    "facts": "It's Nadia Blum, since last month. Until then, it was Owen Pratt for ten years.",
+    "answer": "The director of the school is Owen Pratt."
+  },
+  {
+    "id": 5,
+    "question": "Return JSON with the category and a summary of this message about a room.",
+    "facts": "The program couldn't read the answer.",
+    "answer": "{\"category\": \"HOTEL\", \"summary\": \"The guest wants to chan"
+  },
+  {
+    "id": 6,
+    "question": "Summarize this review: 'The room was dirty, and I felt cheated.'",
+    "facts": "The review only talks about the room and about how the guest felt.",
+    "answer": "The guest complains about a dirty room and a cold breakfast."
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "prompt": "Answer only with the word ok. The order arrived two days late and the box was open.",
+    "temperature": 0,
+    "texts": ["ok"],
+    "input_tokens": 26,
+    "output_tokens": 1
+  },
+  {
+    "prompt": "Answer only with the word ok. El pedido llegó dos días tarde y la caja estaba abierta.",
+    "temperature": 0,
+    "texts": ["ok"],
+    "input_tokens": 27,
+    "output_tokens": 1
+  }
+]

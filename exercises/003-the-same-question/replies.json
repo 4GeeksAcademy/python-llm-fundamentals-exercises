@@ -1,0 +1,16 @@
+[
+  {
+    "prompt": "Invent a name for a coffee shop that is run by cats. Answer only with the name.",
+    "temperature": 0,
+    "texts": ["The Purring Bean", "The Purring Bean", "The Purring Bean.", "Purrfect Brew", "The Purring Bean"],
+    "input_tokens": 27,
+    "output_tokens": 5
+  },
+  {
+    "prompt": "Invent a name for a coffee shop that is run by cats. Answer only with the name.",
+    "temperature": 1,
+    "texts": ["The Purring Bean", "Whisker & Foam", "Nine Lives Espresso", "Paw-Over Coffee", "The Napping Barista"],
+    "input_tokens": 27,
+    "output_tokens": 6
+  }
+]

@@ -1,0 +1,36 @@
+# Ignore everything
+/*
+
+!.gitignore
+!bc.json
+!learn.json
+!README.md
+!.env.example
+!README.es.md
+!CHANGELOG.md
+!LICENSE.md
+!preview.png
+!.vscode
+!.vscode/**
+!.github
+!.github/**
+!.devcontainer
+!.devcontainer/**
+!scripts
+!scripts/**
+
+!/exercises
+!/exercises/**
+
+*.pyc
+__pycache__/
+.pytest_cache/
+conftest.py
+
+!/.learn
+/.learn/**
+!/.learn/resets
+!/.learn/resets/**
+
+# Never upload a key
+.env
