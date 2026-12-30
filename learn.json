@@ -1,0 +1,36 @@
+{
+  "language": "python3",
+  "slug": "python-llm-fundamentals-exercises",
+  "title": {
+    "us": "LLM Fundamentals",
+    "es": "Fundamentos de LLM"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to understand language models before you build with them: tokens, temperature, context, cost, failures and which type of model to choose.",
+    "es": "8 ejercicios autocorregidos para entender los modelos de lenguaje antes de construir con ellos: tokens, temperatura, contexto, coste, fallos y qué tipo de modelo elegir."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-llm-fundamentals-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-llm-fundamentals-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "llm"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-llm-fundamentals-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
